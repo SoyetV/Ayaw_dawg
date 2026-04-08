@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Nunito:wght@400;500;600;700;800&display=swap');
+
+:root {
+  /* ── Pink Palette ── */
+  --ink:          #2D1A2E;
+  --plum:         #7C3A6B;
+  --rose:         #D94F8A;
+  --rose-light:   #F072A8;
+  --blush:        #FFB3D1;
+  --petal:        #FFD6E7;
+  --lavender:     #EDD6F5;
+  --lilac:        #C9A0DC;
+  --pearl:        #FFF0F7;
+  --white:        #FFFFFF;
+
+  /* Grays with pink undertone */
+  --gray-50:      #FDF5FA;
+  --gray-100:     #F5E8F2;
+  --gray-200:     #E8D0E4;
+  --gray-400:     #B890B0;
+  --gray-600:     #7A5070;
+
+  /* Accents */
+  --mint:         #6ECBA8;
+  --gold:         #F9C74F;
+  --coral:        #FF6B8A;
+
+  /* ── Semantic tokens ── */
+  --bg:           var(--pearl);
+  --surface:      var(--white);
+  --border:       var(--gray-100);
+  --text:         var(--ink);
+  --text-muted:   var(--gray-600);
+  --accent:       var(--rose);
+  --accent-light: var(--blush);
+  --accent-dim:   var(--petal);
+
+  /* ── Gradients ── */
+  --grad-primary: linear-gradient(135deg, var(--plum), var(--rose));
+  --grad-soft:    linear-gradient(135deg, var(--rose-light), var(--blush));
+  --grad-bg:      linear-gradient(160deg, #fff0f7 0%, #fdf5fa 50%, #f5e8f2 100%);
+
+  /* ── Spacing & shape ── */
+  --nav-h:  68px;
+  --r-sm:   8px;
+  --r-md:   14px;
+  --r-lg:   20px;
+  --r-xl:   28px;
+  --r-pill: 999px;
+
+  /* ── Shadows (pink-tinted) ── */
+  --sh-xs: 0 1px 2px rgba(217,79,138,.06);
+  --sh-sm: 0 2px 8px rgba(217,79,138,.10);
+  --sh-md: 0 6px 24px rgba(217,79,138,.14);
+  --sh-lg: 0 16px 48px rgba(217,79,138,.18);
+
+  --ease: cubic-bezier(.25,.8,.25,1);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { font-size: 15px; scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background: var(--grad-bg);
+  background-attachment: fixed;
+  color: var(--text);
+  min-height: 100vh;
+}
+
+img { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+button { font-family: inherit; cursor: pointer; }
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--blush); border-radius: 99px; }
+::-webkit-scrollbar-thumb:hover { background: var(--rose-light); }
